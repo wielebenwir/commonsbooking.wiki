@@ -26,6 +26,8 @@ The release/* branch will automatically create a zip file of the plugin as it wi
 ## 6. Release
 * When everything is in order, create a new release in GitHub and point it to the release branch
 * Name the tag just like the version you are going to publish (e.g. 2.9.2). Do NOT prepend a v to the versioning (e.g. v.2.9.2). The tag on WordPress.org must match what is present in the readme.txt
+![image](https://github.com/wielebenwir/commonsbooking/assets/6433480/869b487e-e8bd-4b79-9b95-118ed08d5c7f)
+
 * Publish the release and the release action will pick up from there
 * Confirm the release on WordPress.org using the link in the email
 
