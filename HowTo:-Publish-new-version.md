@@ -12,6 +12,7 @@ The following steps should be done shortly before release to avoid merge conflic
 ## 3. Update release version
 * In the newly created branch, update the readme.txt with the new version number under "Stable Tag" 
 * Also update commonsbooking.php and change "Version" in the header of the file as well as further down the value in the constant COMMONSBOOKING_VERSION
+* Empty the COMMONSBOOKING_VERSION_COMMENT Constant
 
 ## 4. Translations
 * Make sure, that 100% of the strings are translated into German, you can use the little green checkmark to see the result of the checks
