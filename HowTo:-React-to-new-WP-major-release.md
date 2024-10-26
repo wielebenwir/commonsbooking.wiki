@@ -6,7 +6,7 @@ Follow the core releases under [https://make.wordpress.org/core/](https://make.w
 
 # When a release candidate is published
 * Edit .wp-env.json and replace the version in "Core" with a URL to the latest RC
-* Wait for the E2E tests to finish and check the screenshots of the "Tested" runs
+* Wait for the E2E tests to finish and check the screenshots of the "Tested" runs (the tested keyword stands for the version mentioned in the "core" tab, for the other versions that value is overwritten)
 * Repeat for every new RC 
 
 # When a new major version is released
