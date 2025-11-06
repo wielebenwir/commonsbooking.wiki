@@ -1,5 +1,7 @@
 This documentation is a WIP
 
+In order to be able to edit Javascript, as well as for most CommonsBooking development, WP_DEBUG needs to be set to true in your wp-config.php.
+
 The JavaScript files are all located in the assets folder, which is organised into domains, (admin, global, map, packaged, public). Inside these domains is a folder called js which contains the built file such as public.js. It is automatically built from the source files in the src/ subfolder. For the public example this would be the bookings.js and litepicker.js
 
 When trying to edit JS source, always edit the js files in the src folder. The files are built using the ‘grunt’ command, which must be executed directly in the commonsbooking folder. To ensure that `grunt` is executed after every change, you can use `grunt watch`. Then you don't have to start grunt after every change. 
