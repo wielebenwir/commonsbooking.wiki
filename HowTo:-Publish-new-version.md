@@ -10,10 +10,14 @@ The following steps should be done shortly before release to avoid merge conflic
 * Update the changelog in the readme.txt file, do not forget to add the date of the release
 
 ## 3. Update release version
-* In the newly created branch, update the readme.txt with the new version number under "Stable Tag" 
-* Also update commonsbooking.php and change "Version" in the header of the file as well as further down the value in the constant COMMONSBOOKING_VERSION
+* In the newly created branch, update the readme.txt with the new version number under "Stable 
 * Empty the COMMONSBOOKING_VERSION_COMMENT Constant
-* Update the version in the package.json
+* Update the version number in the following files:
+  * commonsbooking.php and change "Version" in the header of the file as well as further down the value in the constant COMMONSBOOKING_VERSION
+  * docs/.vitepress/config.mts COMMONSBOOKING_VERSION_STRING
+  * readme.txt
+  * package.json
+  * composer.json
 
 ## 4. Translations
 * Make sure, that 100% of the strings are translated into German, you can use the little green checkmark to see the result of the checks
