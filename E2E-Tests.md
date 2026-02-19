@@ -1,0 +1,2 @@
+The E2E tests are executed using Cypress against wp-env, see the README.md for how to run them.
+Please note, that when running the E2E tests locally, they will be run out of the main folder while in CI, they are run from the plugin out of the build folder.
