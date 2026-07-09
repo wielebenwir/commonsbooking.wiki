@@ -19,6 +19,10 @@ The following steps should be done shortly before release to avoid merge conflic
   * package.json
   * composer.json
 
+You might need to run 
+`composer update --lock --ignore-platform-reqs`
+after updating composer.json
+
 ## 4. Translations
 * Make sure, that 100% of the strings are translated into German, you can use the little green checkmark to see the result of the checks
 * The entry "E2E Tests / i18n-coverage (push)" should show "100%"
